@@ -33,17 +33,7 @@ The application loads the trained model and predicts student learning behaviour.
 - Dataset/ → Dataset used for training
 - signup.db → Database file
 
-## ▶️ How to Run the Project
 
-1. Install requirements:
-   pip install -r requirements.txt
+-------------------------------------------------
 
-2. Run the application:
-   python app.py
-
-3. Open browser:
-   http://127.0.0.1:5000/
-
----
-
-👩‍💻 Developed by: Bhavani
+👩‍💻 Developed by: Sriram Tenneti
